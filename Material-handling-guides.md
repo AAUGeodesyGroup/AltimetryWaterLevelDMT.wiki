@@ -69,7 +69,7 @@ change the path of files on line 5-6. Run the script. The output is a Matlab fil
 
 ## Dahiti
 
-The download of data is limited to 250 stations for every 24 hours.
+> :warning: The download of data is limited to 250 stations for every 24 hours.>
 
 1. Open python script _Download_Dahiti_data.py_
 2. Insert API key on line 35.
@@ -148,9 +148,21 @@ $\color{#00AB39}{\text{When working on another basin, the following variables ne
 
 ## _Analysis_ProcessingCentres_Data.m_
 
-The Matlab file Analysis ProcessingCentres Data.m can only be used when the folder Saved Matlab Files
+>:warning: The Matlab file Analysis ProcessingCentres Data.m can only be used when the folder Saved Matlab Files
 with the subfolder Basinname Extracted Stations contains the Matlab files of 3 dataprocessing centres
 from the same period of year. Those Matlab files are generated from Matlab files Extract Basinname data.m
-based on second selection.
+based on second selection.>
 
+1. Open the Matlab file _Analysis_ProcessingCentres_Data.m_
+2. Change following inputs:
+- Path of files on line 325 and 326
+- PeriodYear
 
+$\color{#00AB39}{\text{When working on another basin, the following also needs to be changed:}}$
+- Path of files on line 16
+- numBasins
+- Basin1
+- Basin2
+3. Optional: To change the number of time series plots shown in the figure window, modify the value
+(9) on lines 276, 289, 297, and 307.
+4. Run the script.
