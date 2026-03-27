@@ -18,8 +18,6 @@ _Files2Download_CLMS_Data_ is stored. The name of the CSV file should be _CLMS_c
 Insert your name instead of _Name_.
 4. Copy the name of the CSV file and insert in python code [as shown in the guide for using python scripts](#how-to-use-python-scripts-for-downloading-the-newest-satellite).
 
-
-
 ## Dahiti
 
 1. Go to [Registration page](https://dahiti.dgfi.tum.de/en/register/) and create an account.
@@ -38,7 +36,6 @@ password [here](https://dahiti.dgfi.tum.de/en/password/)
 <img width="124" height="38" alt="hydroweb_guide1" src="https://github.com/user-attachments/assets/5375378a-8d57-4e37-a7a0-3e8ebaf20d31" />
 
 4. Click _Create_ and copy the API-Key and insert in python code [as shown in the guide for using python scripts](#how-to-use-python-scripts-for-downloading-the-newest-satellite).
-
 
 # How to use python scripts for downloading the newest satellite
 data from the dataprocessing center websites 
@@ -93,7 +90,7 @@ is ready to run again after 24 hours.
 
 1. Open python script _Download_Hydroweb_data.py_
 2. Insert API key on line 42.
-3. $\color{#00AB39}{\text{ If working on other basin(s), change the area of interest by giving the max and min of latitude and longitude inside _bbox_ on line 51. The order of giving the coordinates is shown on line 47. }}$
+3. Add the area of interest by giving the max and min of latitude and longitude inside _bbox_ on line 51. The order of giving the coordinates is shown on line 47. $\color{#00AB39}{\text{ If working on other basin(s), change the area of interest.}}$
 4. On line 51 you can change the identifier _HYDROWEB_RIVERS_OPE_ to be another identifier, if
 the interest of the project is something else. The name of other identifier can be found inside Details
 when a product is chosen in [Hydroweb webpage](https://hydroweb.next.theia-land.fr/).
@@ -101,4 +98,61 @@ when a product is chosen in [Hydroweb webpage](https://hydroweb.next.theia-land.
 $\color{#F28100}{\text{(When the data of basin needs to be updated, run the python script again and follow the next steps.)}}$
 6. A new folder named _my_hydroweb_data_(given date).zip_ appears. Change the name of the folder to
 _Hydroweb_basinname_, where _basinname_ indicates the name of the downloaded basin.
+
+# How to use the Matlab scripts from the main folder
+
+## _Extract_CLMS_data.m_
+
+1. Open _Extract_CLMS_data.m_
+2. Change inputs on line 17-124. Following variables are frequently adjusted:
+- TempCoveragePct
+- MaxDays
+- startperiod
+- endperiod
+
+$\color{#00AB39}{\text{When working on another basin, the following variables need to be changed:}}$
+- PlaceOfFiles
+- BasinName
+3. Run the script.
+
+## _Extract_Dahiti_data.m_
+1. Open _Extract_Dahiti_data.m_
+2. Change inputs on line 17-122. Following variables are frequently changed:
+- TempCoveragePct
+- MaxDays
+- startperiod
+- endperiod
+
+$\color{#00AB39}{\text{When working on another basin, the following variables need to be changed:}}$
+- PlaceOfFiles
+- BasinName
+- VectorBasinName1
+- VectorBasinName2 (If there are 2 basins.)
+- NumberOfVectorBasins (If VectorBasinName2 is also used, set the input to 2.)
+3. Run the script.
+
+
+## _Extract_Hydroweb_data.m_
+1. Open _Extract_Hydroweb_data.m_
+2. Change inputs on line 17-122. Following variables are frequently changed:
+- TempCoveragePct
+- MaxDays
+- startperiod
+- endperiod
+
+$\color{#00AB39}{\text{When working on another basin, the following variables need to be changed:}}$
+- PlaceOfFiles
+- BasinName
+- VectorBasinName1
+- VectorBasinName2 (If there are 2 basins.)
+- NumberOfVectorBasins (If VectorBasinName2 is also used, set the input to 2.)
+3. Run the script.
+
+## _Analysis_ProcessingCentres_Data.m_
+
+The Matlab file Analysis ProcessingCentres Data.m can only be used when the folder Saved Matlab Files
+with the subfolder Basinname Extracted Stations contains the Matlab files of 3 dataprocessing centres
+from the same period of year. Those Matlab files are generated from Matlab files Extract Basinname data.m
+based on second selection.
+
 
