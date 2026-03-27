@@ -16,7 +16,7 @@ have an user.
 field A1 and password in field A2. Save the excel file as CSV. Store the CSV in the folder
 _Files2Download_CLMS_Data_ is stored. The name of the CSV file should be _CLMS_credentials_Name.csv_.
 Insert your name instead of _Name_.
-4. Copy the name of the CSV file and insert in python code [as shown in the guide for using python scripts](# how-to-use-python-scripts-for-downloading-the-newest-satellite-data-from-the-dataprocessing-center-websites).
+4. Copy the name of the CSV file and insert in python code [as shown in the guide for using python scripts](#-how-to-use-python-scripts-for-downloading-the-newest-satellite-data-from-the-dataprocessing-center-websites).
 
 ## Dahiti
 
