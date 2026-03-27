@@ -28,7 +28,7 @@ password [here](https://dahiti.dgfi.tum.de/en/password/)
 3. Click _My Profile_ and scroll down where API-Key appears.
 <img width="312" height="283" alt="Dahiti_guide1" src="https://github.com/user-attachments/assets/70c50ea4-71ef-495e-b99a-c06c78d3ded1" />
 
-4. Click _Request/Renew API-Key_. Copy the API-Key and insert in python code [as shown in the guide for using python scripts](#how-to-use-python-scripts-for-downloading-the-newest-satellite-data-from-the-dataprocessing-center-websites).
+4. Click _Request/Renew API-Key_. Copy the API-Key and insert in python code [as shown in the guide for using python scripts](#how-to-use-python-scripts-for-downloading-the-newest-satellite).
 
 ## Hydroweb
 
@@ -37,10 +37,68 @@ password [here](https://dahiti.dgfi.tum.de/en/password/)
 3. Click _User settings_ and the API-Key appears at the top of the pop-up window.
 <img width="124" height="38" alt="hydroweb_guide1" src="https://github.com/user-attachments/assets/5375378a-8d57-4e37-a7a0-3e8ebaf20d31" />
 
-4. Click _Create_ and copy the API-Key and insert in python code [as shown in the guide for using python scripts](#how-to-use-python-scripts-for-downloading-the-newest-satellite-data-from-the-dataprocessing-center-websites).
+4. Click _Create_ and copy the API-Key and insert in python code [as shown in the guide for using python scripts](#how-to-use-python-scripts-for-downloading-the-newest-satellite).
 
 
 # How to use python scripts for downloading the newest satellite
 data from the dataprocessing center websites 
 
+## CLMS
+
+1. Go to folder _Files2Download_CLMS_Data_. Make sure the CSV file _CLMS_credentials_Name.csv_ is in this folder.
+2. Open python script _Download_CLMS_data.py_ and insert the name of the CSV file _CLMS_credentials_Name.csv_
+on line 30. Change line 33 if needed - see comment on line 33.
+3. Before the python script can download data for a specific basin, there are some extra steps to make.
+Go to [River Water Level 2002-present (vector), global, Near Real Time – version 2](https://land.copernicus.eu/en/products/water-bodies/water-level-rivers-near-real-time-v2.0#download).
+4. Click this _CSV resource_ and download the CSV file. Store the CSV file in folder
+_Files2Download_CLMS_Data_. This CSV file contains all CLMS stations in the world. $\color{#F28100}{\text{(Download this CSV file again when the newest data is needed and follow the next steps.)}}$
+![CLMS_guide_2](https://github.com/user-attachments/assets/3f274290-63da-47b6-b8c1-e2b868a4ccd0)
+
+5. Open _CLMS_CSV2MatFile.m_. Make sure the CSV filename is correctly written on line 8. Run
+Matlab script to convert CSV to a Matlab file called _CLMS_CSV2MAT.mat_
+6. Open _CLMS_Extract_Stations_from CSV.m_. Change the path of files on line 7-12.
+$\color{#00AB39}{\text{If working on other basin(s), then change the name of the basin(s) on line 20 and 25.}}$
+7. Run Matlab script. It will take around 8-10 minutes. The output file is a CSV file called
+_CLMS_Basinname_Station_Information.csv_ (_Basinname_ indicates the desired basin) and contains only
+the CLMS stations inside the desired basin(s). Make sure the CSV file is in folder
+_Files2Download_CLMS_Data_.
+8. Go back to the python script _Download_CLMS_data.py_.
+9. Insert the name of the CSV file (_CLMS_Basinname_Station_Information.csv_) on line 42.
+10. Open Spyder or other program and run the python script. Ignore the error _Status code_: 422, which
+appears because the first row in the CSV file contains the title for each columns.
+11. A new folder, called _downloads_ appears in the folder, which contains the downloaded files. Rename
+the folder to _CLMS_basinname_. Give the name of the downloaded basin instead of _basinname_.
+12. Move the _CLMS_basinname_ folder outside the folder _Files2Download_CLMS_Data_ and into the
+main folder.
+13. In folder _Files2Download_CLMS_Data_ find the Matlab file _Unique_CLMS_data.m_. Open it and
+change the path of files on line 5-6. Run the script. The output is a Matlab file called _Selected_CLMS_Stations.mat_
+
+
+## Dahiti
+
+1. Open python script _Download_Dahiti_data.py_
+2. Insert API key on line 35.
+3. $\color{#00AB39}{\text{If working on other basin(s), change the area of interest by giving max and min of latitude and longitude on line 65-68.}}$
+4. On line 91 change the number given in [ ]. When running the script for the first time, enter 1.
+After that, the amount of downloaded data determines the next number.
+5. Open Spyder or other program and run the python script.
+$\color{#F28100}{\text{(When the data of basin needs to be updated, run the python script again and follow the next steps.)}}$
+6. The Dahiti data appears in the computer’s Downloads folder. Create a folder named _Dahiti_basinname_,
+where _basinname_ indicates the name of the downloaded basin. Move the Dahiti data from Downloads
+folder to _Dahiti_basinname_ folder.
+7. Change the number given in [ ] on line 91 based on the amount of downloaded data, so the script
+is ready to run again after 24 hours.
+
+## Hydroweb
+
+1. Open python script _Download_Hydroweb_data.py_
+2. Insert API key on line 42.
+3. $\color{#00AB39}{\text{ If working on other basin(s), change the area of interest by giving the max and min of latitude and longitude inside _bbox_ on line 51. The order of giving the coordinates is shown on line 47. }}$
+4. On line 51 you can change the identifier _HYDROWEB_RIVERS_OPE_ to be another identifier, if
+the interest of the project is something else. The name of other identifier can be found inside Details
+when a product is chosen in [Hydroweb webpage](https://hydroweb.next.theia-land.fr/).
+5. Open Spyder or other program and run the python script.
+$\color{#F28100}{\text{(When the data of basin needs to be updated, run the python script again and follow the next steps.)}}$
+6. A new folder named _my_hydroweb_data_(given date).zip_ appears. Change the name of the folder to
+_Hydroweb_basinname_, where _basinname_ indicates the name of the downloaded basin.
 
