@@ -1,5 +1,6 @@
 Welcome to the AltimetryWaterLevelDMT wiki!
-### :pushpin: Explanation of text colors
+
+**:pushpin: Explanation of text colors**
 
 **Want to work with different basin(s)?**:  Change inputs where $\color{#00AB39}{\text{the text is green colored}}$ and follow the subsequent steps in the guides.
 
