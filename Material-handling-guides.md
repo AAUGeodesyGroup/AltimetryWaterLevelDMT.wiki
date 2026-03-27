@@ -69,6 +69,8 @@ change the path of files on line 5-6. Run the script. The output is a Matlab fil
 
 ## Dahiti
 
+The download of data is limited to 250 stations for every 24 hours.
+
 1. Open python script _Download_Dahiti_data.py_
 2. Insert API key on line 35.
 3. $\color{#00AB39}{\text{If working on other basin(s), change the area of interest by giving max and min of latitude and longitude on line 65-68.}}$
