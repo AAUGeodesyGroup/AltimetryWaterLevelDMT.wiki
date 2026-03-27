@@ -15,7 +15,7 @@ have an user.
 field A1 and password in field A2. Save the excel file as CSV. Store the CSV in the folder
 _Files2Download_CLMS_Data_ is stored. The name of the CSV file should be _CLMS_credentials_Name.csv_.
 Insert your name instead of _Name_.
-4. Copy the name of the CSV file and insert in python code [as shown in the guide for using python scripts](#how-to-use-python-scripts-for-downloading-the-newest-satellite).
+4. Copy the name of the CSV file and insert in python code [as shown in the guide for using python scripts](#how-to-use-python-scripts-for-downloading-the-newest-satellite-data-from-the-dataprocessing-center-websites).
 
 ## Dahiti
 
@@ -25,7 +25,7 @@ password [here](https://dahiti.dgfi.tum.de/en/password/)
 3. Click _My Profile_ and scroll down where API-Key appears.
 <img width="312" height="283" alt="Dahiti_guide1" src="https://github.com/user-attachments/assets/70c50ea4-71ef-495e-b99a-c06c78d3ded1" />
 
-4. Click _Request/Renew API-Key_. Copy the API-Key and insert in python code [as shown in the guide for using python scripts](#how-to-use-python-scripts-for-downloading-the-newest-satellite).
+4. Click _Request/Renew API-Key_. Copy the API-Key and insert in python code [as shown in the guide for using python scripts](#how-to-use-python-scripts-for-downloading-the-newest-satellite-data-from-the-dataprocessing-center-websites).
 
 ## Hydroweb
 
@@ -34,7 +34,7 @@ password [here](https://dahiti.dgfi.tum.de/en/password/)
 3. Click _User settings_ and the API-Key appears at the top of the pop-up window.
 <img width="124" height="38" alt="hydroweb_guide1" src="https://github.com/user-attachments/assets/5375378a-8d57-4e37-a7a0-3e8ebaf20d31" />
 
-4. Click _Create_ and copy the API-Key and insert in python code [as shown in the guide for using python scripts](#how-to-use-python-scripts-for-downloading-the-newest-satellite).
+4. Click _Create_ and copy the API-Key and insert in python code [as shown in the guide for using python scripts](#how-to-use-python-scripts-for-downloading-the-newest-satellite-data-from-the-dataprocessing-center-websites).
 
 # How to use python scripts for downloading the newest satellite data from the dataprocessing center websites 
 
