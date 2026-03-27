@@ -36,7 +36,7 @@ under section 4).
 3. Click _User settings_ and the API-Key appears at the top of the pop-up window.
 <img width="124" height="38" alt="hydroweb_guide1" src="https://github.com/user-attachments/assets/5375378a-8d57-4e37-a7a0-3e8ebaf20d31" />
 
-4. Click Create and copy the API-Key and insert in python code (see information under section 4).
+4. Click Create and copy the API-Key and insert in python code [as given in the guide below](#how-to-use-python-scripts-for-downloading-the-newest-satellite-data-from-the-dataprocessing-center-websites).
 
 
 # How to use python scripts for downloading the newest satellite
