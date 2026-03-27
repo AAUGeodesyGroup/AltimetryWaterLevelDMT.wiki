@@ -1,7 +1,6 @@
 Welcome to the AltimetryWaterLevelDMT wiki!
 
-# How to create an account on dataprocessing center websites
-to access satellite data
+# How to create an account on dataprocessing center websites to access satellite data
 
 Downloading CLMS, Dahiti and Hydroweb data requires an account.
 
@@ -37,16 +36,13 @@ password [here](https://dahiti.dgfi.tum.de/en/password/)
 
 4. Click _Create_ and copy the API-Key and insert in python code [as shown in the guide for using python scripts](#how-to-use-python-scripts-for-downloading-the-newest-satellite).
 
-# How to use python scripts for downloading the newest satellite
-data from the dataprocessing center websites 
+# How to use python scripts for downloading the newest satellite data from the dataprocessing center websites 
 
 ## CLMS
 
 1. Go to folder _Files2Download_CLMS_Data_. Make sure the CSV file _CLMS_credentials_Name.csv_ is in this folder.
-2. Open python script _Download_CLMS_data.py_ and insert the name of the CSV file _CLMS_credentials_Name.csv_
-on line 30. Change line 33 if needed - see comment on line 33.
-3. Before the python script can download data for a specific basin, there are some extra steps to make.
-Go to [River Water Level 2002-present (vector), global, Near Real Time – version 2](https://land.copernicus.eu/en/products/water-bodies/water-level-rivers-near-real-time-v2.0#download).
+2. Open python script _Download_CLMS_data.py_ and insert the name of the CSV file _CLMS_credentials_Name.csv_ on line 30. Change line 33 if needed - see comment on line 33.
+3. Before the python script can download data for a specific basin, there are some extra steps to make. Go to [River Water Level 2002-present (vector), global, Near Real Time – version 2](https://land.copernicus.eu/en/products/water-bodies/water-level-rivers-near-real-time-v2.0#download).
 4. Click this _CSV resource_ and download the CSV file. Store the CSV file in folder
 _Files2Download_CLMS_Data_. This CSV file contains all CLMS stations in the world. $\color{#F28100}{\text{(Download this CSV file again when the newest data is needed and follow the next steps.)}}$
 ![CLMS_guide_2](https://github.com/user-attachments/assets/3f274290-63da-47b6-b8c1-e2b868a4ccd0)
