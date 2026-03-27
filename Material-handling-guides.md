@@ -1,4 +1,10 @@
 Welcome to the AltimetryWaterLevelDMT wiki!
+### :pushpin: Explanation of text colors
+
+**Want to work with different basin(s)?**:  Change inputs where $\color{#00AB39}{\text{the text is green colored}}$ and follow the subsequent steps in the guides.
+
+**Want to download recent data from dataprocessing center websites?** Find $\color{#F28100}{\text{the orange colored texts}}$ and follow the subsequent steps in the guides. 
+
 
 # How to create an account on dataprocessing center websites to access satellite data
 
@@ -9,7 +15,7 @@ Downloading CLMS, Dahiti and Hydroweb data requires an account.
 1. Go to [dataspace.copernicus.eu](https://dataspace.copernicus.eu/)
 2. Click on _Your profile_. Register and follow the instructions of the website or login if you already
 have an user.
-<img width="926" height="281" alt="CLMS_guide_1" src="https://github.com/user-attachments/assets/d4b7cfdc-8e43-4b08-8dca-f639b5c08718" />
+<img width="463" height="141" alt="CLMS_guide_1" src="https://github.com/user-attachments/assets/d4b7cfdc-8e43-4b08-8dca-f639b5c08718" />
 
 3. Copy your username and password and insert in an empty excel file. Username should be in
 field A1 and password in field A2. Save the excel file as CSV. Store the CSV in the folder
@@ -23,7 +29,7 @@ Insert your name instead of _Name_.
 2. Sign in. If login is failed write an email to <christian.schwatke@tum.de>. Or try request a new
 password [here](https://dahiti.dgfi.tum.de/en/password/)
 3. Click _My Profile_ and scroll down where API-Key appears.
-<img width="312" height="283" alt="Dahiti_guide1" src="https://github.com/user-attachments/assets/70c50ea4-71ef-495e-b99a-c06c78d3ded1" />
+<img width="156" height="141" alt="Dahiti_guide1" src="https://github.com/user-attachments/assets/70c50ea4-71ef-495e-b99a-c06c78d3ded1" />
 
 4. Click _Request/Renew API-Key_. Copy the API-Key and insert in python code [as shown in the guide for using python scripts](#how-to-use-python-scripts-for-downloading-the-newest-satellite-data-from-the-dataprocessing-center-websites).
 
@@ -45,7 +51,7 @@ password [here](https://dahiti.dgfi.tum.de/en/password/)
 3. Before the python script can download data for a specific basin, there are some extra steps to make. Go to [River Water Level 2002-present (vector), global, Near Real Time – version 2](https://land.copernicus.eu/en/products/water-bodies/water-level-rivers-near-real-time-v2.0#download).
 4. Click this _CSV resource_ and download the CSV file. Store the CSV file in folder
 _Files2Download_CLMS_Data_. This CSV file contains all CLMS stations in the world. $\color{#F28100}{\text{(Download this CSV file again when the newest data is needed and follow the next steps.)}}$
-![CLMS_guide_2](https://github.com/user-attachments/assets/3f274290-63da-47b6-b8c1-e2b868a4ccd0)
+<img width="693" height="349" alt="CLMS_guide_2" src="https://github.com/user-attachments/assets/3f274290-63da-47b6-b8c1-e2b868a4ccd0" />
 
 5. Open _CLMS_CSV2MatFile.m_. Make sure the CSV filename is correctly written on line 8. Run
 Matlab script to convert CSV to a Matlab file called _CLMS_CSV2MAT.mat_
@@ -69,7 +75,7 @@ change the path of files on line 5-6. Run the script. The output is a Matlab fil
 
 ## Dahiti
 
-> :warning: The download of data is limited to 250 stations for every 24 hours.>
+> :warning: The download of data is limited to 250 stations for every 24 hours.
 
 1. Open python script _Download_Dahiti_data.py_
 2. Insert API key on line 35.
@@ -151,7 +157,7 @@ $\color{#00AB39}{\text{When working on another basin, the following variables ne
 >:warning: The Matlab file Analysis ProcessingCentres Data.m can only be used when the folder Saved Matlab Files
 with the subfolder Basinname Extracted Stations contains the Matlab files of 3 dataprocessing centres
 from the same period of year. Those Matlab files are generated from Matlab files Extract Basinname data.m
-based on second selection.>
+based on second selection.
 
 1. Open the Matlab file _Analysis_ProcessingCentres_Data.m_
 2. Change following inputs:
