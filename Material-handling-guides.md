@@ -2,7 +2,7 @@ Welcome to the AltimetryWaterLevelDMT wiki!
 
 **:pushpin: Explanation of text colors**
 
-**Want to work with different basin(s)?**:  Change inputs where $\color{#00AB39}{\text{the text is green colored}}$ and follow the subsequent steps in the guides.
+**Want to work with different basin(s)?**  Change inputs where $\color{#00AB39}{\text{the text is green colored}}$ and follow the subsequent steps in the guides.
 
 **Want to download recent data from dataprocessing center websites?** Find $\color{#F28100}{\text{the orange colored texts}}$ and follow the subsequent steps in the guides. 
 
