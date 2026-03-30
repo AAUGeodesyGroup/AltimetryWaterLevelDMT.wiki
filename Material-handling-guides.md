@@ -111,7 +111,7 @@ _Hydroweb_basinname_, where _basinname_ indicates the name of the downloaded bas
 ## _Extract_CLMS_data.m_
 
 1. Open _Extract_CLMS_data.m_
-2. Change inputs on line 17-124. Following variables are frequently adjusted:
+2. Change inputs on line 14-111. Following variables are frequently adjusted:
 - TempCoveragePct
 - MaxDays
 - startperiod
@@ -124,7 +124,7 @@ $\color{#00AB39}{\text{When working on another basin, the following variables ne
 
 ## _Extract_Dahiti_data.m_
 1. Open _Extract_Dahiti_data.m_
-2. Change inputs on line 17-122. Following variables are frequently changed:
+2. Change inputs on line 17-121. Following variables are frequently changed:
 - TempCoveragePct
 - MaxDays
 - startperiod
@@ -141,7 +141,7 @@ $\color{#00AB39}{\text{When working on another basin, the following variables ne
 
 ## _Extract_Hydroweb_data.m_
 1. Open _Extract_Hydroweb_data.m_
-2. Change inputs on line 17-122. Following variables are frequently changed:
+2. Change inputs on line 17-119. Following variables are frequently changed:
 - TempCoveragePct
 - MaxDays
 - startperiod
