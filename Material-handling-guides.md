@@ -155,9 +155,9 @@ $\color{#00AB39}{\text{When working on another basin, the following variables ne
 
 ## _Analysis_ProcessingCentres_Data.m_
 
->:warning: The Matlab file Analysis ProcessingCentres Data.m can only be used when the folder Saved Matlab Files
-with the subfolder Basinname Extracted Stations contains the Matlab files of 3 dataprocessing centres
-from the same period of year. Those Matlab files are generated from Matlab files Extract Basinname data.m
+>:warning: The Matlab file _Analysis_ProcessingCentres_Data.m_ can only be used when the folder _Saved_Matlab_Files_
+with the subfolder _Basinname_Extracted_Stations_ contains the Matlab files of 3 dataprocessing centres
+from the same period of year. Those Matlab files are generated from Matlab files _Extract_Basinname_data.m_
 based on second selection.
 
 1. Open the Matlab file _Analysis_ProcessingCentres_Data.m_
