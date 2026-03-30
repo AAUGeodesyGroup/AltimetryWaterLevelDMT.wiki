@@ -106,6 +106,8 @@ _Hydroweb_basinname_, where _basinname_ indicates the name of the downloaded bas
 
 # How to use the Matlab scripts from the main folder
 
+> :warning: The scripts were created using MATLAB version R2024b. Using an older version may result in errors.
+
 ## _Extract_CLMS_data.m_
 
 1. Open _Extract_CLMS_data.m_
