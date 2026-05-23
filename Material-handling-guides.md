@@ -82,14 +82,14 @@ change the path of files on line 5-6. Run the script. The output is a Matlab fil
 2. Insert API key on line 35.
 3. $\color{#00AB39}{\text{If working on other basin(s), change the area of interest by giving max and min of latitude and longitude on line 65-68.}}$
 4. On line 91 change the number given in [ ]. When running the script for the first time, enter 1.
-After that, the amount of downloaded data determines the next number.
+After that, the amount of downloaded data determines the next number given in [ ] after 24 hours are pased by. After that, the amount of downloaded data determines the next number entered in [ ] after 24 hours have passed.
 5. Open Spyder or other program and run the python script.
 $\color{#F28100}{\text{(When the data of basin needs to be updated, run the python script again and follow the next steps.)}}$
 6. The Dahiti data appears in the computer’s Downloads folder. Create a folder named _Dahiti_basinname_,
 where _basinname_ indicates the name of the downloaded basin. Move the Dahiti data from Downloads
 folder to _Dahiti_basinname_ folder.
 7. Change the number given in [ ] on line 91 based on the amount of downloaded data, so the script
-is ready to run again after 24 hours.
+is ready to run again after 24 hours to download the next 250 stations.
 
 ## Hydroweb
 
