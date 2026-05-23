@@ -67,10 +67,8 @@ _Files2Download_CLMS_Data_.
 10. Open Spyder or other program and run the python script. Ignore the error _Status code_: 422, which
 appears because the first row in the CSV file contains the title for each columns.
 11. A new folder, called _downloads_ appears in the folder, which contains the downloaded files. Rename
-the folder to _CLMS_basinname_. Give the name of the downloaded basin instead of _basinname_.
-12. Move the _CLMS_basinname_ folder outside the folder _Files2Download_CLMS_Data_ and into the
-main folder.
-13. In folder _Files2Download_CLMS_Data_ find the Matlab file _Unique_CLMS_data.m_. Open it and
+the folder to _Raw_CLMS_basinname_. Give the name of the downloaded basin instead of _basinname_.
+12. In folder _Files2Download_CLMS_Data_ find the Matlab file _Unique_CLMS_data.m_. Open it and
 change the path of files on line 5-6. Run the script. The output is a Matlab file called _Selected_CLMS_Stations.mat_
 
 
@@ -175,3 +173,18 @@ $\color{#00AB39}{\text{When working on another basin, the following also needs t
 3. Optional: To change the number of time series plots shown in the figure window, modify the value
 (9) on lines 276, 289, 297, and 307.
 4. Run the script.
+
+# Adding custome shapefiles
+If you wish to use other shapefiles to work with, instead of the 33 main world basin vectors, do the following steps:
+
+1. Under the folder _BackgroundFiles_ create a new folder and name it _Custom_shapefiles_.
+2. Add the desired shapefile to the folder _Custom_shapefiles_. 
+3. Open the Matlab file _shapefile2vec.m_ and on line 11 change the name of the imported shapefile. 
+4. On line 20 add the name of the attribute from the shapefile that wil determine what the created vec files would be called. The names of the vec files would indicate the names for specific areas.
+5. On line 30 the amount of decimals for coordinates can be changed. 
+6. Run the Matlab file _shapefile2vec.m_. The vec files are saved in a folder named _Custom_vec_files_ Feel free to rename the folder, so it reveals its content.
+7. In the Matlab file for Dahiti and Hydroweb (_Extract_basinname_data.m_) change the path given for _basinVectors_ to the renamed folder _Custom_vec_files_.
+
+
+
+
