@@ -94,9 +94,7 @@ is ready to run again after 24 hours to download the next 250 stations.
 1. Open python script _Download_Hydroweb_data.py_
 2. Insert API key on line 42.
 3. Add the area of interest by giving the max and min of latitude and longitude inside _bbox_ on line 51. The order of giving the coordinates is shown on line 47. $\color{#00AB39}{\text{ If working on other basin(s), change the area of interest.}}$
-4. On line 51 you can change the identifier _HYDROWEB_RIVERS_OPE_ to be another identifier, if
-the interest of the project is something else. The name of other identifier can be found inside Details
-when a product is chosen in [Hydroweb webpage](https://hydroweb.next.theia-land.fr/).
+4. On line 51 make sure the identifier is _HYDROWEB_RIVERS_OPE_.
 5. Open Spyder or other program and run the python script.
 $\color{#F28100}{\text{(When the data of basin needs to be updated, run the python script again and follow the next steps.)}}$
 6. A new folder named _my_hydroweb_data_(given date).zip_ appears. Change the name of the folder to
