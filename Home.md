@@ -1,6 +1,6 @@
 Welcome to the Altimetry Water Level Data Management Tool (AltimetryWaterLevelDMT) wiki!
 
-# Material handling guides
+In this wiki the handling of this tool is explained through guides.
 
 **:pushpin: Explanation of text colors**
 
