@@ -4,7 +4,7 @@ In this wiki the handling of this tool is explained through guides.
 
 **:pushpin: Explanation of text colors**
 
-**Want to work with different basin(s)?**  Change inputs where $\color{#00AB39}{\text{the text is green colored}}$ and follow the subsequent steps in the guides.
+**Want to work with different basin?**  Change inputs where $\color{#00AB39}{\text{the text is green colored}}$ and follow the subsequent steps in the guides.
 
 **Want to download recent data from dataprocessing center websites?** Find $\color{#F28100}{\text{the orange colored texts}}$ and follow the subsequent steps in the guides. 
 
@@ -58,11 +58,11 @@ _Files2Download_CLMS_Data_. This CSV file contains all CLMS stations in the worl
 
 5. Open _CLMS_CSV2MatFile.m_. Make sure the CSV filename is correctly written on line 8. Run
 Matlab script to convert CSV to a Matlab file called _CLMS_CSV2MAT.mat_
-6. Open _CLMS_Extract_Stations_from CSV.m_. Change the path of files on line 7-12.
-$\color{#00AB39}{\text{If working on other basin(s), then change the name of the basin(s) on line 20 and 25.}}$
+6. Open _CLMS_Extract_Stations_from CSV.m_.
+$\color{#00AB39}{\text{If working on other basin, then change the name of the basin on line 14.}}$
 7. Run Matlab script. It will take around 8-10 minutes. The output file is a CSV file called
 _CLMS_Basinname_Station_Information.csv_ (_Basinname_ indicates the desired basin) and contains only
-the CLMS stations inside the desired basin(s). Make sure the CSV file is in folder
+the CLMS stations inside the desired basin. Make sure the CSV file is in folder
 _Files2Download_CLMS_Data_.
 8. Go back to the python script _Download_CLMS_data.py_.
 9. Insert the name of the CSV file (_CLMS_Basinname_Station_Information.csv_) on line 42.
@@ -80,7 +80,7 @@ change the path of files on line 5-6. Run the script. The output is a Matlab fil
 
 1. Open python script _Download_Dahiti_data.py_
 2. Insert API key on line 35.
-3. $\color{#00AB39}{\text{If working on other basin(s), change the area of interest by giving max and min of latitude and longitude on line 65-68.}}$
+3. $\color{#00AB39}{\text{If working on other basin, change the area of interest by giving max and min of latitude and longitude on line 65-68.}}$
 4. On line 91 change the number given in [ ]. When running the script for the first time, enter 1.
 After that, the amount of downloaded data determines the next number given in [ ] after 24 hours are pased by. After that, the amount of downloaded data determines the next number entered in [ ] after 24 hours have passed.
 5. Open Spyder or other program and run the python script.
@@ -95,7 +95,7 @@ is ready to run again after 24 hours to download the next 250 stations.
 
 1. Open python script _Download_Hydroweb_data.py_
 2. Insert API key on line 42.
-3. Add the area of interest by giving the max and min of latitude and longitude inside _bbox_ on line 51. The order of giving the coordinates is shown on line 47. $\color{#00AB39}{\text{ If working on other basin(s), change the area of interest.}}$
+3. Add the area of interest by giving the max and min of latitude and longitude inside _bbox_ on line 51. The order of giving the coordinates is shown on line 47. $\color{#00AB39}{\text{ If working on other basin, change the area of interest.}}$
 4. On line 51 make sure the identifier is _HYDROWEB_RIVERS_OPE_.
 5. Open Spyder or other program and run the python script.
 $\color{#F28100}{\text{(When the data of basin needs to be updated, run the python script again and follow the next steps.)}}$
@@ -122,7 +122,7 @@ $\color{#00AB39}{\text{When working on another basin, the following variables ne
 
 ## _Extract_Dahiti_data.m_
 1. Open _Extract_Dahiti_data.m_
-2. Change inputs on line 17-121. Following variables are frequently changed:
+2. Change inputs on line 17-111. Following variables are frequently changed:
 - TempCoveragePct
 - MaxDays
 - startperiod
@@ -131,15 +131,13 @@ $\color{#00AB39}{\text{When working on another basin, the following variables ne
 $\color{#00AB39}{\text{When working on another basin, the following variables need to be changed:}}$
 - PlaceOfFiles
 - BasinName
-- VectorBasinName1
-- VectorBasinName2 (If there are 2 basins.)
-- NumberOfVectorBasins (If VectorBasinName2 is also used, set the input to 2.)
+
 3. Run the script.
 
 
 ## _Extract_Hydroweb_data.m_
 1. Open _Extract_Hydroweb_data.m_
-2. Change inputs on line 17-119. Following variables are frequently changed:
+2. Change inputs on line 17-111. Following variables are frequently changed:
 - TempCoveragePct
 - MaxDays
 - startperiod
@@ -148,9 +146,7 @@ $\color{#00AB39}{\text{When working on another basin, the following variables ne
 $\color{#00AB39}{\text{When working on another basin, the following variables need to be changed:}}$
 - PlaceOfFiles
 - BasinName
-- VectorBasinName1
-- VectorBasinName2 (If there are 2 basins.)
-- NumberOfVectorBasins (If VectorBasinName2 is also used, set the input to 2.)
+
 3. Run the script.
 
 ## _Analysis_ProcessingCentres_Data.m_
@@ -162,16 +158,14 @@ based on second selection.
 
 1. Open the Matlab file _Analysis_ProcessingCentres_Data.m_
 2. Change following inputs:
-- Path of files on line 325 and 326
 - PeriodYear
 
 $\color{#00AB39}{\text{When working on another basin, the following also needs to be changed:}}$
-- Path of files on line 16
-- numBasins
-- Basin1
-- Basin2
+- Path of files on line 15
+- BasinName
+
 3. Optional: To change the number of time series plots shown in the figure window, modify the value
-(9) on lines 276, 289, 297, and 307.
+(9) on lines 241, 254, 262 and 272.
 4. Run the script.
 
 # Adding custome shapefiles
