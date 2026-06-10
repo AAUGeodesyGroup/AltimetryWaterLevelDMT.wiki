@@ -60,7 +60,7 @@ _Files2Download_CLMS_Data_. This CSV file contains all CLMS stations in the worl
 Matlab script to convert CSV to a Matlab file called _CLMS_CSV2MAT.mat_
 6. Open _CLMS_Extract_Stations_from CSV.m_.
 $\color{#00AB39}{\text{If working on other basin, then change the name of the basin on line 14.}}$
-7. Run Matlab script. It will take around 8-10 minutes. The output file is a CSV file called
+7. Run Matlab script. It will take some time. The output file is a CSV file called
 _CLMS_Basinname_Station_Information.csv_ (_Basinname_ indicates the desired basin) and contains only
 the CLMS stations inside the desired basin. Make sure the CSV file is in folder
 _Files2Download_CLMS_Data_.
