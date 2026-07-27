@@ -102,6 +102,12 @@ $\color{#F28100}{\text{(When the data of basin needs to be updated, run the pyth
 6. A new folder named _my_hydroweb_data_(given date).zip_ appears. Change the name of the folder to
 _Hydroweb_basinname_, where _basinname_ indicates the name of the downloaded basin.
 
+# How to download other dataset from websites
+
+## GWM lakes
+
+## HydroLAKES
+
 # How to use the Matlab scripts from the main folder
 
 > :warning: The scripts were created using MATLAB version R2024b. Using an older version may result in errors.
@@ -120,7 +126,9 @@ $\color{#00AB39}{\text{When working on another basin, the following variables ne
 - BasinName
 3. Run the script.
 
+
 ## _Extract_Dahiti_data.m_
+
 1. Open _Extract_Dahiti_data.m_
 2. Change inputs on line 17-111. Following variables are frequently changed:
 - TempCoveragePct
@@ -136,6 +144,7 @@ $\color{#00AB39}{\text{When working on another basin, the following variables ne
 
 
 ## _Extract_Hydroweb_data.m_
+
 1. Open _Extract_Hydroweb_data.m_
 2. Change inputs on line 17-111. Following variables are frequently changed:
 - TempCoveragePct
@@ -148,6 +157,7 @@ $\color{#00AB39}{\text{When working on another basin, the following variables ne
 - BasinName
 
 3. Run the script.
+
 
 ## _Analysis_ProcessingCentres_Data.m_
 
