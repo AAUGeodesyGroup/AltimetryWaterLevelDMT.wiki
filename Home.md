@@ -28,7 +28,7 @@ Insert your name instead of _Name_.
 
 ## Dahiti
 
-1. Go to [Registration page](https://dahiti.dgfi.tum.de/en/register/) and create an account.
+1. Go to [registration page](https://dahiti.dgfi.tum.de/en/register/) and create an account.
 2. Sign in. If login is failed write an email to <christian.schwatke@tum.de>. Or try request a new
 password [here](https://dahiti.dgfi.tum.de/en/password/)
 3. Click _My Profile_ and scroll down where API-Key appears.
@@ -81,15 +81,13 @@ change the path of files on line 5-6. Run the script. The output is a Matlab fil
 1. Open python script _Download_Dahiti_data.py_
 2. Insert API key on line 35.
 3. $\color{#00AB39}{\text{If working on other basin, change the area of interest by giving max and min of latitude and longitude on line 65-68.}}$
-4. On line 91 change the number given in [ ]. When running the script for the first time, enter 1.
-After that, the amount of downloaded data determines the next number given in [ ] after 24 hours are pased by. After that, the amount of downloaded data determines the next number entered in [ ] after 24 hours have passed.
-5. Open Spyder or other program and run the python script.
+4. On line 91 `for target in targets[:250]:` the first 250 Dahiti stations will be downloaded.
+5. Open Spyder or other program and run the python script. When the python script has ran, it will display the total number of Dahiti stations found within the chosen basin. For example: _Dataset(s) found: 567_
 $\color{#F28100}{\text{(When the data of basin needs to be updated, run the python script again and follow the next steps.)}}$
 6. The Dahiti data appears in the computer’s Downloads folder. Create a folder named _Dahiti_basinname_,
 where _basinname_ indicates the name of the downloaded basin. Move the Dahiti data from Downloads
 folder to _Dahiti_basinname_ folder.
-7. Change the number given in [ ] on line 91 based on the amount of downloaded data, so the script
-is ready to run again after 24 hours to download the next 250 stations.
+7. To download the next batch of stations, modify the index range in `for target in targets[:250]:` to `for target in targets[250:500]:`. Continue increasing the range in increments of 250, for example: [500:750], [750:1000]. Repeat the download with modified index range after 24 hours has passed until all stations have been downloaded. 
 
 ## Hydroweb
 
@@ -102,11 +100,28 @@ $\color{#F28100}{\text{(When the data of basin needs to be updated, run the pyth
 6. A new folder named _my_hydroweb_data_(given date).zip_ appears. Change the name of the folder to
 _Hydroweb_basinname_, where _basinname_ indicates the name of the downloaded basin.
 
-# How to download other dataset from websites
+# How to download other datasets from websites
 
 ## GWM lakes
 
+1. Go to [website for gwm lake](https://earth.gsfc.nasa.gov/gwm/lake/Index).
+2. Click on _Download all the 10-day Resolution Products_.
+<img width="409" height="437" alt="image" src="https://github.com/user-attachments/assets/73d34dc9-ac0c-4c8e-ad35-6ea7731fb75d" />
+
+3. After the download rename the folder to _gwm_lake_10day_ and move it to the main folder.
+4. Open the Matlab script _Extract_GWM_lake_data.m_ and run.
+5. The output is a Matlab file called _GWM_Lake_Data_basinname.mat_, where _basinname_ indicates the name of the chosen basin. This Matlab file will be used in the Matlab script _Analysis_ProcessingCentres_Data.m_.
+
+
 ## HydroLAKES
+
+1. Go to [website for HydroLAKES](https://www.hydrosheds.org/products/hydrolakes)
+2. Scroll down to _Data download_ the bottom of the website and download _Lake polygons (including all attributes) in shapefileformat_.
+3. Move the downloaded _HydroLAKES_polys_v10_shp_ folder to _BackgroundFiles_ folder.
+4. Open the Matlab script _HydroLAKES_in_Basin.m_ and make sure the name of the downloaded folder is correct on line 26. 
+5. Run the Matlab script. 
+6. The output are hydrolakes inside the chosen basin, saved as vec files in the folder _HydroLAKES_. Those files will be used in the Matlab script _Analysis_ProcessingCentres_Data.m_.
+
 
 # How to use the Matlab scripts from the main folder
 
@@ -184,7 +199,7 @@ If you wish to use other shapefiles to work with, instead of the 33 main world b
 1. Under the folder _BackgroundFiles_ create a new folder and name it _Custom_shapefiles_.
 2. Add the desired shapefile to the folder _Custom_shapefiles_. 
 3. Open the Matlab file _shapefile2vec.m_ and on line 11 change the name of the imported shapefile. 
-4. On line 20 add the name of the attribute from the shapefile that wil determine what the created vec files would be called. The names of the vec files would indicate the names for specific areas.
+4. On line 20 add the name of the attribute from the shapefile that will determine what the created vec files would be called. The names of the vec files will indicate the names for specific areas.
 5. On line 30 the amount of decimals for coordinates can be changed. 
 6. Run the Matlab file _shapefile2vec.m_. The vec files are saved in a folder named _Custom_vec_files_ Feel free to rename the folder, so it reveals its content.
 7. In the Matlab file for Dahiti and Hydroweb (_Extract_basinname_data.m_) change the path given for _basinVectors_ to the renamed folder _Custom_vec_files_.
