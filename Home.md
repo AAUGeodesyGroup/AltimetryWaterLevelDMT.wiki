@@ -204,6 +204,40 @@ If you wish to use other shapefiles to work with, instead of the 33 main world b
 6. Run the Matlab file _shapefile2vec.m_. The vec files are saved in a folder named _Custom_vec_files_ Feel free to rename the folder, so it reveals its content.
 7. In the Matlab file for Dahiti and Hydroweb (_Extract_basinname_data.m_) change the path given for _basinVectors_ to the renamed folder _Custom_vec_files_.
 
+# Citation to datasets downloaded from websites
 
+Make sure to cite to used datasets. Below you can find information about where to find information about how to make the citation.
 
+## CLMS
+
+The way to cite it: [Data policy](https://land.copernicus.eu/en/data-policy)
+
+The DOI url to the CLMS dataset: [CLMS dataset information](https://land.copernicus.eu/en/products/water-bodies/water-level-rivers-near-real-time-v2.0#general_info) 
+
+## Dahiti
+
+The way to cite it: [Dahiti dataset information](https://dahiti.dgfi.tum.de/en/products/water-level-altimetry/)
+
+## Hydroweb
+
+Follow this guide for finding the citation:
+1. Sign in on [Hydroweb webpage](https://hydroweb.next.theia-land.fr/)
+2. Click on _Catalog_
+<img width="1053" height="52" alt="image" src="https://github.com/user-attachments/assets/859fe405-121f-4516-b51f-e26816b6af25" />
+
+3. In the search bar type in: Theia Hydroweb Operational Rivers
+4. Click on _Details_
+<img width="467" height="258" alt="image" src="https://github.com/user-attachments/assets/0df352eb-95c9-4b6c-aabe-fc1eb5fa2ad1" />
+
+5. At the bottom of _description_ you find the details for citation.
+
+## Gwm lakes
+
+Coming soon...
+
+## HydroLAKES
+
+The downloaded _HydroLAKES_ folder comes with a "HydroLAKES_TechDoc_v10.pdf", where the information about citation is described on page 15.
+
+The document and citation is also available on the [HydroLAKES dataset information](https://www.hydrosheds.org/products/hydrolakes).
 
