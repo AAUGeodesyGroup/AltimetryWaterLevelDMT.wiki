@@ -30,7 +30,7 @@ Insert your name instead of _Name_.
 
 1. Go to [registration page](https://dahiti.dgfi.tum.de/en/register/) and create an account.
 2. Sign in. If login is failed write an email to <christian.schwatke@tum.de>. Or try request a new
-password [here](https://dahiti.dgfi.tum.de/en/password/)
+password [here](https://dahiti.dgfi.tum.de/en/password/).
 3. Click _My Profile_ and scroll down where API-Key appears.
 <img width="156" height="141" alt="Dahiti_guide1" src="https://github.com/user-attachments/assets/70c50ea4-71ef-495e-b99a-c06c78d3ded1" />
 
@@ -38,12 +38,13 @@ password [here](https://dahiti.dgfi.tum.de/en/password/)
 
 ## Hydroweb
 
-1. Go to [Registration page](https://hydroweb.next.theia-land.fr/auth/realms/hysope/login-actions/registration?client_id=hydroweb.next&tab_id=rPRolvrPAyg&client_data=eyJydSI6Imh0dHBzOi8vaHlkcm93ZWIubmV4dC50aGVpYS1sYW5kLmZyLyIsInJ0IjoiY29kZSIsInJtIjoiZnJhZ21lbnQiLCJzdCI6ImExOTZhNjZhLTkwMTUtNGE4MC1iMjVmLThhODc1ZmE5MTc3ZSJ9) and create an account.
+1. Go to [Hydroweb website](https://hydroweb.next.theia-land.fr/authentication/login?callbackURL=%2F) and create an account.
 2. Sign in.
-3. Click _User settings_ and the API-Key appears at the top of the pop-up window.
-<img width="124" height="38" alt="hydroweb_guide1" src="https://github.com/user-attachments/assets/5375378a-8d57-4e37-a7a0-3e8ebaf20d31" />
+3. Click on 
+<img width="143" height="49" alt="image" src="https://github.com/user-attachments/assets/7a8f39e6-6484-4fb1-9a4a-fa752a02571b" />
 
-4. Click _Create_ and copy the API-Key and insert in python code [as shown in the guide for using python scripts](#how-to-use-python-scripts-for-downloading-the-newest-satellite-data-from-the-dataprocessing-center-websites).
+4. Click on _My Account_.
+5. Create and copy the API-Key and insert in python code [as shown in the guide for using python scripts](#how-to-use-python-scripts-for-downloading-the-newest-satellite-data-from-the-dataprocessing-center-websites).
 
 # How to use python scripts for downloading the newest satellite data from the dataprocessing center websites 
 
@@ -56,7 +57,7 @@ password [here](https://dahiti.dgfi.tum.de/en/password/)
 _Files2Download_CLMS_Data_. This CSV file contains all CLMS stations in the world. $\color{#F28100}{\text{(Download this CSV file again when the newest data is needed and follow the next steps.)}}$
 <img width="693" height="349" alt="CLMS_guide_2" src="https://github.com/user-attachments/assets/3f274290-63da-47b6-b8c1-e2b868a4ccd0" />
 
-5. Open _CLMS_CSV2MatFile.m_. Make sure the CSV filename is correctly written on line 8. Run
+5. Open _CLMS_CSV2MatFile.m_. Make sure the CSV filename is correctly written on line 9. Run
 Matlab script to convert CSV to a Matlab file called _CLMS_CSV2MAT.mat_
 6. Open _CLMS_Extract_Stations_from CSV.m_.
 $\color{#00AB39}{\text{If working on other basin, then change the name of the basin on line 14.}}$
@@ -71,7 +72,7 @@ appears because the first row in the CSV file contains the title for each column
 11. A new folder, called _downloads_ appears in the folder, which contains the downloaded files. Rename
 the folder to _Raw_CLMS_basinname_. Give the name of the downloaded basin instead of _basinname_.
 12. In folder _Files2Download_CLMS_Data_ find the Matlab file _Unique_CLMS_data.m_. Open it and
-change the path of files on line 5-6. Run the script. The output is a Matlab file called _Selected_CLMS_Stations.mat_
+change the name of folder on line 6. Run the script. The output is a Matlab file called _Selected_CLMS_Stations.mat_
 
 
 ## Dahiti
@@ -82,12 +83,12 @@ change the path of files on line 5-6. Run the script. The output is a Matlab fil
 2. Insert API key on line 35.
 3. $\color{#00AB39}{\text{If working on other basin, change the area of interest by giving max and min of latitude and longitude on line 65-68.}}$
 4. On line 91 `for target in targets[:250]:` the first 250 Dahiti stations will be downloaded.
-5. Open Spyder or other program and run the python script. When the python script has ran, it will display the total number of Dahiti stations found within the chosen basin. For example: _Dataset(s) found: 567_
+5. Open Spyder or other program and run the python script. When the python script has ran, it will display the total number of Dahiti stations found within the chosen basin. For example: Dataset(s) found: 567
 $\color{#F28100}{\text{(When the data of basin needs to be updated, run the python script again and follow the next steps.)}}$
-6. The Dahiti data appears in the computer’s Downloads folder. Create a folder named _Dahiti_basinname_,
-where _basinname_ indicates the name of the downloaded basin. Move the Dahiti data from Downloads
-folder to _Dahiti_basinname_ folder.
-7. To download the next batch of stations, modify the index range in `for target in targets[:250]:` to `for target in targets[250:500]:`. Continue increasing the range in increments of 250, for example: [500:750], [750:1000]. Repeat the download with modified index range after 24 hours has passed until all stations have been downloaded. 
+6. The Dahiti data appears in the computer’s _Downloads_ folder. Create a folder named _Dahiti_basinname_,
+where _basinname_ indicates the name of the downloaded basin. Move the Dahiti data from _Downloads_
+folder to _Dahiti_basinname_ folder. Move the _Dahiti_basinname_ folder into the main folder. 
+7. To download the next batch of stations, modify the index range on line 91 in script _Download_Dahiti_data.py_ `for target in targets[:250]:` to `for target in targets[250:500]:`. Continue increasing the range in increments of 250, for example: [500:750], [750:1000]. Repeat the download with modified index range for every 24 hours until all stations have been downloaded. 
 
 ## Hydroweb
 
@@ -118,9 +119,10 @@ _Hydroweb_basinname_, where _basinname_ indicates the name of the downloaded bas
 1. Go to [website for HydroLAKES](https://www.hydrosheds.org/products/hydrolakes)
 2. Scroll down to _Data download_ the bottom of the website and download _Lake polygons (including all attributes) in shapefileformat_.
 3. Move the downloaded _HydroLAKES_polys_v10_shp_ folder to _BackgroundFiles_ folder.
-4. Open the Matlab script _HydroLAKES_in_Basin.m_ and make sure the name of the downloaded folder is correct on line 26. 
-5. Run the Matlab script. 
-6. The output are hydrolakes inside the chosen basin, saved as vec files in the folder _HydroLAKES_. Those files will be used in the Matlab script _Analysis_ProcessingCentres_Data.m_.
+4. Open the Matlab script _HydroLAKES_in_Basin.m_ 
+5. Make sure the name of the chosen basin is correct on line 9 and also the name of the downloaded folder on line 26. 
+6. Run the Matlab script. 
+7. The output are hydrolakes inside the chosen basin, saved as vec files in the folder _HydroLAKES_. Those files will be used in the Matlab script _Analysis_ProcessingCentres_Data.m_.
 
 
 # How to use the Matlab scripts from the main folder
@@ -130,7 +132,7 @@ _Hydroweb_basinname_, where _basinname_ indicates the name of the downloaded bas
 ## _Extract_CLMS_data.m_
 
 1. Open _Extract_CLMS_data.m_
-2. Change inputs on line 14-111. Following variables are frequently adjusted:
+2. Change inputs on line 19-109. Following variables are frequently adjusted:
 - TempCoveragePct
 - MaxDays
 - startperiod
@@ -145,7 +147,7 @@ $\color{#00AB39}{\text{When working on another basin, the following variables ne
 ## _Extract_Dahiti_data.m_
 
 1. Open _Extract_Dahiti_data.m_
-2. Change inputs on line 17-111. Following variables are frequently changed:
+2. Change inputs on line 18-108. Following variables are frequently changed:
 - TempCoveragePct
 - MaxDays
 - startperiod
@@ -161,7 +163,7 @@ $\color{#00AB39}{\text{When working on another basin, the following variables ne
 ## _Extract_Hydroweb_data.m_
 
 1. Open _Extract_Hydroweb_data.m_
-2. Change inputs on line 17-111. Following variables are frequently changed:
+2. Change inputs on line 18-108. Following variables are frequently changed:
 - TempCoveragePct
 - MaxDays
 - startperiod
@@ -183,17 +185,18 @@ based on second selection.
 
 1. Open the Matlab file _Analysis_ProcessingCentres_Data.m_
 2. Change following inputs:
-- PeriodYear
+- PeriodYear on line 35
 
 $\color{#00AB39}{\text{When working on another basin, the following also needs to be changed:}}$
-- Path of files on line 15
-- BasinName
+- Path of files on line 18-19
+- BasinName on line 26
 
 3. Optional: To change the number of time series plots shown in the figure window, modify the value
-(9) on lines 241, 254, 262 and 272.
+(9) on lines 235, 248, 256 and 266.
 4. Run the script.
 
 # Adding custome shapefiles
+
 If you wish to use other shapefiles to work with, instead of the 33 main world basin vectors, do the following steps:
 
 1. Under the folder _BackgroundFiles_ create a new folder and name it _Custom_shapefiles_.
@@ -202,7 +205,11 @@ If you wish to use other shapefiles to work with, instead of the 33 main world b
 4. On line 20 add the name of the attribute from the shapefile that will determine what the created vec files would be called. The names of the vec files will indicate the names for specific areas.
 5. On line 30 the amount of decimals for coordinates can be changed. 
 6. Run the Matlab file _shapefile2vec.m_. The vec files are saved in a folder named _Custom_vec_files_ Feel free to rename the folder, so it reveals its content.
-7. In the Matlab file for Dahiti and Hydroweb (_Extract_basinname_data.m_) change the path given for _basinVectors_ to the renamed folder _Custom_vec_files_.
+7. Change the path given for _basinVectors_ to the renamed folder _Custom_vec_files_ in the following scripts:
+- _CLMS_Extract_Stations_from_CSV.m_ in _Files2Download_CLMS_Data_ folder on line 9
+- _Extract_Dahiti_data.m_ and _Extract_Hydroweb_data.m_ on line 11
+- _Extract_GWM_lake_data.m_ on line 10
+- _HydroLAKES_in_Basin.m_ in _BackgroundFile_ folder on line 7
 
 # Citation to datasets downloaded from websites
 
