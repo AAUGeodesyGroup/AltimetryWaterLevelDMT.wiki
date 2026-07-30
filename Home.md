@@ -103,6 +103,8 @@ _Hydroweb_basinname_, where _basinname_ indicates the name of the downloaded bas
 
 # How to download other datasets from websites
 
+> :warning: The scripts were created using MATLAB version R2024b. Using an older version may result in errors.
+
 ## GWM lakes
 
 1. Go to [website for gwm lake](https://earth.gsfc.nasa.gov/gwm/lake/Index).
