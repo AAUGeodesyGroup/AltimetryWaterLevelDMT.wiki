@@ -95,7 +95,8 @@ folder to _Dahiti_basinname_ folder. Move the _Dahiti_basinname_ folder into the
 1. Open python script _Download_Hydroweb_data.py_
 2. Insert API key on line 42.
 3. Add the area of interest by giving the max and min of latitude and longitude inside _bbox_ on line 51. The order of giving the coordinates is shown on line 47. $\color{#00AB39}{\text{ If working on other basin, change the area of interest.}}$
-4. On line 51 make sure the identifier is _HYDROWEB_RIVERS_OPE_.
+4. On line 51 make sure the identifier is _HYDROWEB_RIVERS_OPE_. 
+Each data product available on [Hydroweb website](https://hydroweb.next.theia-land.fr/) has a unique identifier listed under _Details_. To download a different data product, replace the identifier.
 5. Open Spyder or other program and run the python script.
 $\color{#F28100}{\text{(When the data of basin needs to be updated, run the python script again and follow the next steps.)}}$
 6. A new folder named _my_hydroweb_data_(given date).zip_ appears. Change the name of the folder to
@@ -174,6 +175,10 @@ $\color{#00AB39}{\text{When working on another basin, the following variables ne
 $\color{#00AB39}{\text{When working on another basin, the following variables need to be changed:}}$
 - PlaceOfFiles
 - BasinName
+
+If the identifier was replaced with other input than _HYDROWEB_RIVERS_OPE_ in the python script _Download_Hydroweb_data.py_ the following is needed to know:
+
+Other data product from Hydroweb might have different data structure, therefore there might be needed to make adjustments in this matlab script. Change the name of folder, where the new data is, on line 34. Change the input for which last line the txt-file should be read for accessing only the data columns. Depending on how the data product is structured the script given on line 118-138 should be changed. 
 
 3. Run the script.
 
