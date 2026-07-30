@@ -179,9 +179,9 @@ $\color{#00AB39}{\text{When working on another basin, the following variables ne
 ## _Analysis_ProcessingCentres_Data.m_
 
 >:warning: The Matlab file _Analysis_ProcessingCentres_Data.m_ can only be used when the folder _Saved_Matlab_Files_
-with the subfolder _Basinname_Extracted_Stations_ contains the Matlab files of 3 dataprocessing centres
+with the subfolder _Basinname_Extracted_Stations_ contains the Matlab files of CLMS, Dahiti and Hydroweb dataprocessing centres
 from the same period of year. Those Matlab files are generated from Matlab files _Extract_Basinname_data.m_
-based on second selection.
+by second selection.
 
 1. Open the Matlab file _Analysis_ProcessingCentres_Data.m_
 2. Change following inputs:
@@ -190,6 +190,7 @@ based on second selection.
 $\color{#00AB39}{\text{When working on another basin, the following also needs to be changed:}}$
 - Path of files on line 18-19
 - BasinName on line 26
+- Name of Gwm lake matlab file on line 271
 
 3. Optional: To change the number of time series plots shown in the figure window, modify the value
 (9) on lines 235, 248, 256 and 266.
@@ -210,6 +211,7 @@ If you wish to use other shapefiles to work with, instead of the 33 main world b
 - _Extract_Dahiti_data.m_ and _Extract_Hydroweb_data.m_ on line 11
 - _Extract_GWM_lake_data.m_ on line 10
 - _HydroLAKES_in_Basin.m_ in _BackgroundFile_ folder on line 7
+- _Analysis_ProcessingCentres_Data.m_ on line 384
 
 # Citation to datasets downloaded from websites
 
