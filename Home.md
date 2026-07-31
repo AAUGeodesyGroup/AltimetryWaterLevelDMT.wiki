@@ -193,6 +193,7 @@ by second selection.
 1. Open the Matlab file _Analysis_ProcessingCentres_Data.m_
 2. Change following inputs:
 - PeriodYear on line 35
+- Distance between stations for finding triple and double matches on line 211
 
 $\color{#00AB39}{\text{When working on another basin, the following also needs to be changed:}}$
 - Path of files on line 18-19
