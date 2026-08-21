@@ -120,7 +120,7 @@ _Hydroweb_basinname_, where _basinname_ indicates the name of the downloaded bas
 ## HydroLAKES
 
 1. Go to [website for HydroLAKES](https://www.hydrosheds.org/products/hydrolakes).
-2. Scroll down to _Data download_ and download _Lake polygons (including all attributes) in shapefileformat_.
+2. Scroll down to _Data download_ and download _Lake polygons (including all attributes) in shapefile format_.
 3. Move the downloaded _HydroLAKES_polys_v10_shp_ folder to _BackgroundFiles_ folder.
 4. Open the Matlab script _HydroLAKES_in_Basin.m_ 
 5. Make sure the name of the chosen basin is correct on line 9 and also the name of the downloaded folder on line 26. 
@@ -131,11 +131,13 @@ _Hydroweb_basinname_, where _basinname_ indicates the name of the downloaded bas
 
 1. Go to [website for HydroRIVERS](https://www.hydrosheds.org/products/hydrorivers).
 2. Scroll down to _Data download_.
-3. Download the desired data with shapefile file format. 
+3. Download the desired data with shapefile format. 
 4. Move the downloaded folder to _BackgroundFiles_ folder.
 5. Open _HydroRIVERS_in_Basin.m_.
 6. Change the name of basin on line 10.
 7. Change _threshold_ on line 30 depending on how many rivers desired. 
+8. Run the Matlab script.
+9. The output are hydrorivers inside the chosen basin, saved as vec files in the folder _HydroRIVERS_. Those files will be used in the Matlab script _Analysis_ProcessingCentres_Data.m_.
 
 # How to use the Matlab scripts from the main folder
 
@@ -267,3 +269,8 @@ The downloaded _HydroLAKES_ folder comes with a "HydroLAKES_TechDoc_v10.pdf", wh
 
 The document and citation is also available on the [HydroLAKES dataset information](https://www.hydrosheds.org/products/hydrolakes).
 
+## HydroRIVERS
+
+The downloaded _HydroRIVERS_ folder comes with a "HydroRIVERS_TechDoc_v10.pdf", where the information about citation is described on page 7.
+
+The document and citation is also available on the [HydroRIVERS dataset information](https://www.hydrosheds.org/products/hydrorivers).
