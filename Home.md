@@ -134,8 +134,8 @@ _Hydroweb_basinname_, where _basinname_ indicates the name of the downloaded bas
 3. Download the desired data with shapefile format. 
 4. Move the downloaded folder to _BackgroundFiles_ folder.
 5. Open _HydroRIVERS_in_Basin.m_.
-6. Change the name of basin on line 10.
-7. Change _threshold_ on line 30 depending on how many rivers desired. 
+6. Change the name of basin on line 9.
+7. Change _threshold_ on line 29 depending on how many rivers desired. 
 8. Run the Matlab script.
 9. The output are hydrorivers inside the chosen basin, saved as vec files in the folder _HydroRIVERS_. Those files will be used in the Matlab script _Analysis_ProcessingCentres_Data.m_.
 
