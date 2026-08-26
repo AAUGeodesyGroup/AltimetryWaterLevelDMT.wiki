@@ -203,16 +203,16 @@ by second selection.
 
 1. Open the Matlab file _Analysis_ProcessingCentres_Data.m_
 2. Change following inputs:
-- PeriodYear on line 35
-- Distance between stations for finding triple and double matches on line 211
+- PeriodYear on line 36
+- Distance between stations for finding triple and double matches on line 212
 
 $\color{#00AB39}{\text{When working on another basin, the following also needs to be changed:}}$
-- Path of files on line 18-19
-- BasinName on line 26
-- Name of Gwm lake matlab file on line 271
+- Path of files on line 19-21
+- BasinName on line 27
+- Name of Gwm lake matlab file on line 272
 
 3. Optional: To change the number of time series plots shown in the figure window, modify the value
-(9) on lines 235, 248, 256 and 266.
+(9) on lines 236, 249, 257 and 267.
 4. Run the script.
 
 # Adding custome shapefiles
